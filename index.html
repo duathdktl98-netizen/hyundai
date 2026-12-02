@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>현대자동차 — 리디자인</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page" id="page">
+
+<!-- HEADER : 메뉴에 마우스를 올리면 흰 배경 + 하위 메뉴(메가 메뉴)로 바뀜 -->
+<header class="hd" id="hd">
+  <div class="hd-bar">
+    <a class="hd-logo" href="#" aria-label="현대자동차 홈"><img src="assets/logo.png" alt="HYUNDAI" width="211" height="30"></a>
+    <nav class="gnb" id="gnb" aria-label="주 메뉴">
+      <a href="#" data-m="0">모델</a><a href="#" data-m="1">구매/혜택</a><a href="#" data-m="2">내 차 관리 / 서비스</a><a href="#" data-m="3">고객지원</a><a href="#" data-m="4">브랜드</a>
+    </nav>
+    <div class="hd-util">
+      <button type="button" class="ic" aria-label="언어 선택"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9M12 3C9.4 5.6 8.2 8.6 8.2 12s1.2 6.4 3.8 9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <button type="button" class="ic" aria-label="로그인"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.2 18.2c1.4-2 3.4-3 5.8-3s4.4 1 5.8 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <button type="button" class="ic" aria-label="검색"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      <a href="#" class="btn-navy rec">내 차 추천받기</a>
+    </div>
+  </div>
+  <div class="mega" id="mega">
+    <ul class="c0">
+      <li class="solo"><a href="#">전체 모델 보기</a></li>
+      <li class="grp"><b>탐색 도구<i class="minus"></i></b>
+        <ul><li><a href="#">내 차 추천 받기</a></li><li><a href="#">모델 비교</a></li><li><a href="#">사양백과</a></li></ul></li>
+      <li class="grp"><b>전기/수소차<i class="minus"></i></b>
+        <ul><li><a href="#">Hi, EV</a></li><li><a href="#">배터리 정보</a></li></ul></li>
+    </ul>
+    <ul class="c1">
+      <li><a href="#">견적 · 상담<i class="plus"></i></a></li><li><a href="#">혜택<i class="plus"></i></a></li><li><a href="#">전시 · 시승<i class="plus"></i></a></li><li><a href="#">구매 가이드<i class="plus"></i></a></li><li><a href="#">구매 후기</a></li><li><a href="#">차량 교체<i class="plus"></i></a></li><li><a href="#">hyundai shop</a></li><li><a href="#">현대 제네시스 셀렉션</a></li>
+    </ul>
+    <ul class="c2">
+      <li><a href="#">정비 · 차량 관리<i class="plus"></i></a></li><li><a href="#">업데이트<i class="plus"></i></a></li><li><a href="#">전기차 · 수소차<i class="plus"></i></a></li><li><a href="#">블루멤버스<i class="plus"></i></a></li><li><a href="#">디지털 서비스<i class="plus"></i></a></li>
+    </ul>
+    <ul class="c3">
+      <li><a href="#">문의 · 상담<i class="plus"></i></a></li><li><a href="#">정책 안내<i class="plus"></i></a></li><li><a href="#">자료<i class="plus"></i></a></li><li><a href="#">디지털 서비스 지원<i class="plus"></i></a></li><li><a href="#">안전 · 제도<i class="plus"></i></a></li><li><a href="#">공지<i class="plus"></i></a></li>
+    </ul>
+    <ul class="c4">
+      <li><a href="#">브랜드 이야기<i class="plus"></i></a></li><li><a href="#">모터 스포츠<i class="plus"></i></a></li><li><a href="#">사업<i class="plus"></i></a></li><li><a href="#">체험 · 캠페인<i class="plus"></i></a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="top">
+  <img class="cover" src="assets/hero.jpg" alt="">
+  <div class="abs hero-txt">
+    <p class="hero-sub">The Power to Embrace the World</p>
+    <h1 class="hero-tit">PALISADE</h1>
+    <a href="#" class="btn-navy hero-btn">자세히 보기</a>
+  </div>
+  <div class="abs pager" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+  <button type="button" class="abs pause" aria-label="일시정지"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5h2.4v14H8zM13.6 5H16v14h-2.4z" fill="#fff"/></svg></button>
+</section>
+
+<!-- QUICK MENU -->
+<section class="quick">
+  <ul class="abs q-list">
+    <li><a href="#"><img src="assets/q1.png" alt="" width="63" height="52"><span>견적내기</span></a></li>
+    <li><a href="#"><img src="assets/q2.png" alt="" width="60" height="51"><span>구매 상담</span></a></li>
+    <li><a href="#"><img src="assets/q3.png" alt="" width="51" height="51"><span>시승 신청</span></a></li>
+    <li><a href="#"><img src="assets/q4.png" alt="" width="51" height="48"><span>판매처 검색</span></a></li>
+    <li><a href="#"><img src="assets/q5.png" alt="" width="51" height="53"><span>정비예약</span></a></li>
+    <li><a href="#"><img src="assets/q6.png" alt="" width="53" height="46"><span>SHOP</span></a></li>
+    <li><a href="#"><img src="assets/q7.png" alt="" width="43" height="45"><span>충전소 찾기</span></a></li>
+    <li><a href="#"><img src="assets/q8.png" alt="" width="51" height="51"><span>네비 업데이트</span></a></li>
+    <li><a href="#"><img src="assets/q9.png" alt="" width="59" height="55"><span>중고차</span></a></li>
+  </ul>
+</section>
+
+<!-- BEST MODELS -->
+<section class="models">
+  <div class="abs sec-head" style="left:160px;top:120px">
+    <h2 class="h2">Best Models</h2>
+    <p class="desc">많은 고객이 선택한 현대자동차의 인기 모델을 확인해 보세요.</p>
+  </div>
+  <a href="#" class="abs more" style="left:1626px;top:188px">전체 모델 보기<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5.5 2.5 11 8l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+  <div class="abs tabs" id="tabs" role="tablist">
+    <button type="button" role="tab" aria-selected="true" class="on">전체</button><button type="button" role="tab" aria-selected="false">승용</button><button type="button" role="tab" aria-selected="false">SUV</button><button type="button" role="tab" aria-selected="false">수소/전기차</button><button type="button" role="tab" aria-selected="false">상용</button>
+  </div>
+  <ul class="abs m-list">
+    <li class="m-card"><img class="cover" src="assets/m1.jpg" alt="">
+      <div class="m-txt"><h3>The new GRANDEUR</h3><p>모든 탑승자를 더욱 편안하게 케어하는 그랜저</p></div>
+      <div class="m-btns"><a href="#">견적내기</a><a href="#">카탈로그 보기</a></div></li>
+    <li class="m-card"><img class="cover" src="assets/m2.jpg" alt="">
+      <div class="m-txt"><h3>The all-new AVANTE</h3><p>차급을 뛰어넘는 파와 경쾌한 주행</p></div>
+      <div class="m-btns"><a href="#">견적내기</a><a href="#">카탈로그 보기</a></div></li>
+    <li class="m-card"><img class="cover" src="assets/m3.jpg" alt="">
+      <div class="m-txt"><h3>SANTA FE hybrid</h3><p>일상과 일상 사이를 열다</p></div>
+      <div class="m-btns"><a href="#">견적내기</a><a href="#">카탈로그 보기</a></div></li>
+    <li class="m-card"><img class="cover" src="assets/m4.jpg" alt="">
+      <div class="m-txt"><h3>IONIC 9</h3><p>넉넉하고 유연한 공간에서 즐겁고 편리한 라이프</p></div>
+      <div class="m-btns"><a href="#">견적내기</a><a href="#">카탈로그 보기</a></div></li>
+  </ul>
+</section>
+
+<!-- EV / ST1 -->
+<section class="ev">
+  <div class="ev-l">
+    <img class="cover" src="assets/ev.jpg" alt="">
+    <div class="abs ev-txt">
+      <p class="ev-kick">Hi, EV</p>
+      <h2>현대자동차의 전기차를 처음 만나는 순간</h2>
+      <p>지구 환경을 품은 현대자동차의 미래형 모빌리티를 경험해보세요.</p>
+    </div>
+    <a href="#" class="abs ev-btn">전기/ 수소차 충전소 찾기 →</a>
+  </div>
+  <div class="ev-r">
+    <h2 class="abs st-tit">ST1</h2>
+    <p class="abs st-desc">비즈니스의 효율성과 실용성을 높이는 현대자동차의 전동화 비즈니스 플랫폼</p>
+    <img class="abs st-img" src="assets/st1.png" alt="현대 ST1" width="658" height="352">
+    <button type="button" class="abs arr prev" aria-label="이전 차량"><svg viewBox="0 0 50 50" width="50" height="50" aria-hidden="true"><path d="M30 13 18 25l12 12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <button type="button" class="abs arr next" aria-label="다음 차량"><svg viewBox="0 0 50 50" width="50" height="50" aria-hidden="true"><path d="M20 13l12 12-12 12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <dl class="abs spec">
+      <div><dt>가격</dt><dd>5,738만원~</dd></div>
+      <div><dt>전비</dt><dd>0 km/kWh</dd></div>
+      <div><dt>추천 트림</dt><dd>오토 스마트</dd></div>
+    </dl>
+    <div class="abs st-btns"><a href="#" class="fill">견적내기</a><a href="#" class="line">카탈로그 보기</a></div>
+  </div>
+</section>
+
+<!-- TRENDY HYUNDAI -->
+<section class="trendy">
+  <div class="abs sec-head" style="left:160px;top:120px">
+    <h2 class="h2">Trendy Hyundai</h2>
+    <p class="desc">현대자동차와 현대닷컴 소식을 트렌드 리포트로 만나보세요.</p>
+    <a href="#" class="btn-navy sm-btn">전체 보기<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+  </div>
+  <a href="#" class="abs t-card" style="left:896px;top:256px"><img class="cover" src="assets/t1.jpg" alt=""><span class="t-s">AI와 나누는 대화부터<br>다양한 앱 콘텐츠까지</span><b class="t-b">Pleos Connect</b></a>
+  <a href="#" class="abs t-card" style="left:896px;top:766px"><img class="cover" src="assets/t2.jpg" alt=""><span class="t-s">차 안의 즐거움을 넓히는</span><b class="t-b">Pleos App Market</b></a>
+  <a href="#" class="abs t-card" style="left:1351px;top:120px"><img class="cover" src="assets/t3.jpg" alt=""><span class="t-s">대화하듯 편리하게</span><b class="t-b">Gleo AI</b></a>
+  <a href="#" class="abs t-card" style="left:1351px;top:629px"><img class="cover" src="assets/t4.jpg" alt=""><span class="t-s">Pleos Connect를 탑재한</span><b class="t-b">The all-new AVANTE</b></a>
+</section>
+
+<!-- REVIEW -->
+<section class="review">
+  <div class="abs sec-head" style="left:160px;top:100px">
+    <h2 class="h2">Hyundai Life</h2>
+    <p class="desc lg">실사용자들의 생생한 차량 후기를 확인해보세요</p>
+  </div>
+  <a href="#" class="abs more" style="left:1626px;top:167px">전체 후기 보기<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5.5 2.5 11 8l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+  <img class="abs rv-img" src="assets/review.jpg" alt="코나 Hybrid" width="581" height="368">
+  <div class="abs rv-body">
+    <h3>코나 Hybrid<span>에코</span></h3>
+    <p class="rv-text">기존에는 세단을 타다가 코나(1.6T가솔린) 시승해봤는데 정숙하고 차가 승차감도 좋아서 구매했습니다. 하이드로 부시가 들어가 2열 승차감도 좋습니다.하부 방음에도 신경써서 그런지 확실히 조용해요. 밖에서 보이는 사이즈보다 실내가 넓어서 너무 만족합니다. 1열은 직관적이고 미니멀해서 너무 깔끔하고 수납공간도 넉넉해서 좋습니다. 특히 조수석 글로브 박스 위 수납공간 작아보여도 상당히 만족스럽습니다.</p>
+    <p class="rv-meta">50대 초반 / 남성<span class="stars" aria-label="별점 5점">★★★★★</span></p>
+    <ul class="tags"><li>연비가 좋아요</li><li>마음에 쏙 들어요</li><li>뒷자석이 넓어요</li><li>운전이 즐거워요</li></ul>
+  </div>
+  <div class="abs rv-bar" aria-hidden="true"><i></i></div>
+</section>
+
+<!-- HYUNDAI SHOP -->
+<section class="shop">
+  <img class="cover" src="assets/shop-bg.jpg" alt="">
+  <div class="abs shop-head">
+    <p class="kick">Best Products</p>
+    <h2>HYUNDAI SHOP</h2>
+    <p class="sdesc">현대자동차 공식 온라인몰에서 다양한 상품을 확인해보세요.</p>
+    <a href="#" class="shop-btn">Shop<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+  </div>
+  <ul class="abs p-list">
+    <li><a href="#"><img src="assets/sh1.jpg" alt="" width="268" height="242"><p>[H Genuine Acc] 충전 케이블 (가정용)</p><b>310,000원</b></a></li>
+    <li><a href="#"><img src="assets/sh2.jpg" alt="" width="268" height="242"><p>[H Genuine Acc] 차량용 핸디형 무선 청소기 (전용 케이스 증정)</p><b>95,000원</b></a></li>
+    <li><a href="#"><img src="assets/sh3.jpg" alt="" width="268" height="242"><p>[캐스퍼] 러기지박스, 캐스퍼 (AX)</p><b>89,000원</b></a></li>
+    <li><a href="#"><img src="assets/sh4.jpg" alt="" width="268" height="242"><p>[벤딕트] 타이어 공기압 주입기</p><b>62,900원</b></a></li>
+  </ul>
+</section>
+
+<!-- EVENTS -->
+<section class="events">
+  <div class="abs ev-head">
+    <h2 class="h2">EVENTS</h2>
+    <p class="desc">고객님을 위한 스페셜한 이벤트를 통해 즐거운 행운과 경품을 만나보세요</p>
+  </div>
+  <button type="button" class="abs arr" style="left:170px;top:414px" aria-label="이전 이벤트"><svg viewBox="0 0 50 50" width="50" height="50" aria-hidden="true"><path d="M30 13 18 25l12 12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <button type="button" class="abs arr" style="left:1750px;top:414px" aria-label="다음 이벤트"><svg viewBox="0 0 50 50" width="50" height="50" aria-hidden="true"><path d="M20 13l12 12-12 12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <ul class="abs e-list">
+    <li><a href="#"><img class="cover" src="assets/e1.jpg" alt=""><span class="e-txt"><b>현대자동차 K-세일 페스타 프로모션</b><span>바로 지금, 현대자동차 구매하기 가장 좋은 시간!</span></span><small>진행기간 | 2026.10.31 - 2026.12.31</small></a></li>
+    <li><a href="#"><img class="cover" src="assets/e2.jpg" alt=""><span class="e-txt"><b>더현대트래블 여행 할인쿠폰 증정 이벤트</b><span>블루멤버스 고객에게만 드리는 특별한 혜택!</span></span><small>진행기간 | 2026.06.05 - 2026.12.31</small></a></li>
+    <li><a href="#"><img class="cover" src="assets/e3.jpg" alt=""><span class="e-txt"><b>홈충전기 구독 서비스, 마이홈차저</b><span>매월 7만원 대로 누리는 나만의 전용 충전소</span></span><small>진행기간 | 2026.09.30 - 2026.12.31</small></a></li>
+  </ul>
+  <a href="#" class="abs btn-navy e-all">전체 보기</a>
+</section>
+
+<!-- CARD BANNER -->
+<section class="cardbn">
+  <a href="#" class="abs cb-box">
+    <img class="abs cb-img" src="assets/cards.jpg" alt="" width="790" height="357">
+    <span class="abs cb-txt">
+      <span class="cb-s">차량 구매부터 주유 · 충전까지</span>
+      <b>현대자동차 모빌리티 카드 혜택 안내</b>
+      <span class="cb-go">카드 안내 바로 가기<svg viewBox="0 0 17 17" width="17" height="17" aria-hidden="true"><path d="M6 2.5 12 8.5l-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+    </span>
+  </a>
+</section>
+</main>
+
+<!-- 플로팅 메뉴: 평소엔 닫혀 있고, 마우스를 올리면 바로가기가 펼쳐짐. 스크롤해도 화면 오른쪽 아래에 고정 -->
+<div class="float" id="float">
+  <ul class="side" id="side">
+    <li><a href="#"><img src="assets/s1.png" alt="" width="33" height="26"><span><b>디지털 카탈로그</b><small>차량 별 카탈로그 보기</small></span></a></li>
+    <li><a href="#"><img src="assets/s2.png" alt="" width="29" height="25"><span><b>카탈로그</b><small>카탈로그 다운 받기</small></span></a></li>
+    <li><a href="#"><img src="assets/s3.png" alt="" width="29" height="25"><span><b>가격표</b><small>차량 가격표 내려받기</small></span></a></li>
+    <li><a href="#"><img src="assets/s4.png" alt="" width="32" height="29"><span><b>이달의 구매혜택</b><small>차종별 혜택 확인하기</small></span></a></li>
+  </ul>
+  <button type="button" class="side-x" id="sideX" aria-label="바로가기 메뉴 열기" aria-expanded="false"><svg viewBox="0 0 24 24" width="42" height="42" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <a href="#" class="fab" aria-label="채팅 상담"><img src="assets/fab.png" alt="" width="64" height="64"></a>
+  <a href="#top" class="to-top">TOP</a>
+</div>
+
+<!-- FOOTER -->
+<footer class="ft">
+  <img class="abs ft-logo" src="assets/logo-foot.png" alt="HYUNDAI" width="385" height="54">
+  <div class="abs ft-cs">
+    <p class="t">고객센터</p>
+    <p class="tel">080-600-6000</p>
+    <p class="h">(주말/공휴일 휴무) 운영시간 : 08:30 ~ 18:00</p>
+  </div>
+  <ul class="abs ft-l1"><li><a href="#">기업정보</a></li><li><a href="#">IR 정보</a></li><li><a href="#">지속가능경영</a></li></ul>
+  <ul class="abs ft-l2"><li><a href="#">모바일 App</a></li><li><a href="#">저작권안내</a></li><li><a href="#">개인정보 처리방침</a></li><li><a href="#">이용약관</a></li><li><a href="#">프라이버시 센터</a></li><li><a href="#">윤리경영 사이버 감사실</a></li><li><a href="#">사이트맵</a></li></ul>
+  <img class="abs ft-sns" src="assets/sns.svg" alt="유튜브, 인스타그램, 페이스북, X, 블로그" width="188" height="22">
+  <button type="button" class="abs family">Family Site<svg viewBox="0 0 24 24" width="28" height="24" aria-hidden="true"><path d="M7 10l5 5 5-5z" fill="currentColor"/></svg></button>
+  <p class="abs copy">COPYRIGHT © HYUNDAI MOTOR COMPANY. ALL RIGHTS RESERVED.</p>
+  <img class="abs badges" src="assets/badges.png" alt="인증 마크" width="296" height="25">
+</footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+/* 현대자동차 리디자인 — Figma "현대리디" (1920px 기준)
+   화면이 1920px보다 좁으면 main.js가 페이지 전체를 비율대로 축소합니다. */
+:root{--navy:#002c5f;--gray:#666;--line:#ddd}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.page{width:1920px;position:relative;font-family:Pretendard,sans-serif;color:#000;letter-spacing:-.01em;zoom:var(--z,1)}
+.abs{position:absolute}
+img{display:block}
+.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section,footer{position:relative;overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul{list-style:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+
+.btn-navy{display:inline-flex;align-items:center;justify-content:center;gap:4px;background:var(--navy);color:#fff;border-radius:4px;white-space:nowrap}
+.h2{font-size:40px;font-weight:700;line-height:48px}
+.desc{margin-top:18px;font-size:18px;line-height:26px;color:#333;white-space:nowrap}
+.desc.lg{margin-top:10px;font-size:24px;line-height:33px}
+.more{display:flex;align-items:center;gap:4px;font-size:18px;line-height:24px;color:#333;white-space:nowrap}
+
+/* ---------- Header + 메가 메뉴 ---------- */
+.hd{position:sticky;top:0;z-index:50;height:80px;margin-bottom:-80px}
+.hd-bar{position:relative;height:80px}
+.hd.solid .hd-bar,.hd.open .hd-bar{background:#fff}
+.hd.solid{box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.hd-logo{position:absolute;left:160px;top:25px}
+.gnb a{position:absolute;top:30px;font-size:16px;font-weight:500;line-height:19px;white-space:nowrap}
+.gnb a:nth-child(1){left:461px}.gnb a:nth-child(2){left:529px}.gnb a:nth-child(3){left:630px}.gnb a:nth-child(4){left:788px}.gnb a:nth-child(5){left:884px}
+/* 메뉴가 열리면 각 메뉴명이 아래 하위 메뉴 열 가운데로 이동 */
+.hd.open .gnb a{width:148px;margin-left:0;text-align:center;top:31px}
+.hd.open .gnb a:nth-child(1){left:372px}.hd.open .gnb a:nth-child(2){left:636px}.hd.open .gnb a:nth-child(3){left:885px}.hd.open .gnb a:nth-child(4){left:1136px}.hd.open .gnb a:nth-child(5){left:1352px}
+.hd.open .gnb a.cur::after{content:"";position:absolute;left:0;right:0;top:40px;height:2px;background:var(--navy)}
+.hd-util{position:absolute;left:1507px;top:20px;display:flex;align-items:center;gap:10px}
+.hd-util .ic{width:30px;height:30px;display:block}
+.hd-util .ic svg{display:block}
+.rec{margin-left:10px;height:39px;padding:0 16px;font-size:16px;font-weight:500}
+
+.mega{display:none;position:absolute;left:0;top:80px;width:1920px;height:460px;background:#fff;border-top:1px solid #eee;box-shadow:0 12px 20px rgba(0,0,0,.08)}
+.hd.open .mega{display:block}
+.mega>ul{position:absolute;top:23px;width:148px}
+.mega .c0{left:372px}.mega .c1{left:636px}.mega .c2{left:885px;width:150px}.mega .c3{left:1136px}.mega .c4{left:1352px}
+.mega>ul>li{margin-bottom:20px;font-size:16px;line-height:19px;font-weight:500}
+.mega>ul>li>a{display:flex;justify-content:space-between;align-items:center}
+.mega a:hover{color:var(--navy);text-decoration:underline}
+.mega .solo{margin-bottom:38px}
+.mega .grp{margin-bottom:38px}
+.mega .grp b{display:flex;justify-content:space-between;align-items:center;font-weight:500;padding-bottom:7px;border-bottom:1px solid #ddd}
+.mega .grp ul{margin-top:18px}
+.mega .grp ul li{font-weight:400;margin-bottom:16px;color:#333}
+.plus,.minus{position:relative;width:16px;height:16px;flex:none}
+.plus::before,.plus::after,.minus::before{content:"";position:absolute;left:3px;right:3px;top:7.5px;height:1px;background:#555}
+.plus::after{transform:rotate(90deg)}
+.mega>ul.cur>li:first-child>a,.mega>ul.cur .solo a{color:var(--navy)}
+
+/* ---------- Hero ---------- */
+.hero{height:1080px}
+.hero-txt{left:159px;top:388px}
+.hero-sub{font-size:34px;font-weight:500;line-height:41px;white-space:nowrap}
+.hero-tit{margin-top:12px;font-size:73px;font-weight:700;line-height:88px;letter-spacing:.01em}
+.hero-btn{margin-top:46px;width:131px;height:40px;font-size:18px;font-weight:500}
+/* 플로팅 메뉴 (화면 고정) */
+.float{position:fixed;right:122px;bottom:140px;z-index:40;width:187px;display:flex;flex-direction:column;align-items:flex-end;gap:13px}
+.side{display:none;width:187px;margin-bottom:3px}
+.float:hover .side,.float.open .side,.float:has(.side a:focus-visible) .side{display:block}
+.side li+li{margin-top:8px}
+.side a{display:flex;align-items:center;gap:16px;height:62px;padding:0 18px;background:#fff;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.side img{width:33px;height:auto;object-fit:contain}
+.side span{display:flex;flex-direction:column;gap:5px;white-space:nowrap}
+.side b{font-size:16px;font-weight:600;line-height:19px;color:var(--navy)}
+.side small{font-size:12px;line-height:14px;color:var(--gray)}
+.side-x{width:64px;height:64px;border-radius:50%;background:var(--navy);border:1px solid rgba(255,255,255,.4);box-shadow:0 2px 8px rgba(0,0,0,.2);display:flex;align-items:center;justify-content:center}
+/* 닫혀 있을 때는 + 모양, 펼쳐지면 X */
+.side-x svg{transform:rotate(45deg)}
+.float:hover .side-x svg,.float.open .side-x svg{transform:none}
+.fab{width:64px;height:64px;border-radius:50%;overflow:hidden}
+.fab img{width:64px;height:64px;transform:scale(1.25)}
+.to-top{width:64px;height:64px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:600;color:var(--navy)}
+.pager{left:119px;top:1010px;display:flex;gap:14px}
+.pager i{width:400px;height:2px;background:rgba(255,255,255,.4)}
+.pager i.on{background:#fff}
+.pause{left:1774px;top:999px;width:24px;height:24px}
+
+/* ---------- Quick menu ---------- */
+.quick{height:300px}
+.q-list{left:322px;top:96px;display:flex;gap:80px;align-items:flex-start}
+.q-list a{display:flex;flex-direction:column;align-items:center;gap:20px;font-size:18px;font-weight:500;line-height:21px;white-space:nowrap}
+.q-list img{height:52px;width:auto;object-fit:contain}
+.q-list a:hover span{color:var(--navy)}
+
+/* ---------- Best Models ---------- */
+.models{height:988px}
+.tabs{left:160px;top:272px;display:flex;gap:20px}
+.tabs button{height:46px;padding:0 10px;font-size:20px;line-height:24px;color:#888;border-bottom:2px solid transparent}
+.tabs button.on{color:#000;font-weight:600;border-bottom-color:#000}
+.m-list{left:160px;top:348px;display:flex;gap:30px}
+.m-card{position:relative;width:420px;height:440px;overflow:hidden;color:#fff}
+.m-txt{position:absolute;left:40px;top:40px}
+.m-txt h3{font-size:26px;font-weight:700;line-height:31px;white-space:nowrap}
+.m-txt p{margin-top:10px;font-size:16px;line-height:19px;white-space:nowrap}
+.m-btns{display:none;position:absolute;left:40px;top:365px;gap:10px}
+.m-btns a{height:35px;padding:0 16px;display:flex;align-items:center;border:1px solid #fff;border-radius:4px;font-size:16px;font-weight:500}
+.m-btns a:first-child{background:#fff;color:var(--navy)}
+/* 호버 시: 어두운 덮개 + 버튼 표시 (Figma '호버' 상태) */
+.m-card::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45);display:none}
+.m-card:hover::after,.m-card:focus-within::after{display:block}
+.m-card:hover .m-btns,.m-card:focus-within .m-btns{display:flex}
+.m-txt,.m-btns{z-index:1}
+
+/* ---------- EV / ST1 ---------- */
+.ev{height:950px;display:flex}
+.ev-l{position:relative;width:960px;height:950px;overflow:hidden;color:#fff}
+.ev-l::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,44,95,.35),rgba(0,44,95,0) 40%);z-index:1}
+.ev-txt{left:54px;top:66px;z-index:2}
+.ev-kick{font-size:20px;line-height:24px}
+.ev-txt h2{margin-top:16px;font-size:40px;font-weight:700;line-height:48px;white-space:nowrap}
+.ev-txt p:last-child{margin-top:6px;font-size:18px;line-height:24px}
+.ev-btn{left:54px;top:837px;z-index:2;height:47px;padding:0 21px;display:flex;align-items:center;border:1px solid #fff;border-radius:4px;font-size:18px;font-weight:500;background:rgba(0,0,0,.15)}
+.ev-r{position:relative;width:960px;height:950px}
+.st-tit{left:0;width:960px;top:60px;text-align:center;font-size:40px;font-weight:700;line-height:48px}
+.st-desc{left:0;width:960px;top:130px;text-align:center;font-size:18px;line-height:24px;color:#333}
+.st-img{left:151px;top:186px}
+.arr{width:50px;height:50px;color:#555}
+.arr svg{display:block}
+.ev-r .prev{left:90px;top:337px}.ev-r .next{left:820px;top:337px}
+.spec{left:258px;top:612px;width:444px}
+.spec div{display:flex;justify-content:space-between;padding:0 10px 20px;border-bottom:1px solid var(--line);margin-bottom:20px;font-size:18px;line-height:24px}
+.spec div:last-child{border:0;padding-bottom:0}
+.spec dt{color:var(--gray)}
+.spec dd{font-weight:500}
+.st-btns{left:258px;top:840px;display:flex;gap:20px}
+.st-btns a{width:212px;height:50px;display:flex;align-items:center;justify-content:center;border-radius:4px;font-size:18px;font-weight:500}
+.st-btns .fill{background:var(--navy);color:#fff}
+.st-btns .line{border:1px solid var(--navy);color:var(--navy)}
+
+/* ---------- Trendy ---------- */
+.trendy{height:1350px}
+.sm-btn{margin-top:40px;height:41px;padding:0 17px;font-size:16px;font-weight:500}
+.t-card{width:409px;height:464px;overflow:hidden;color:#fff;border-radius:4px}
+.t-card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 65%,rgba(0,0,0,.45));z-index:1}
+.t-s{position:absolute;left:45px;top:45px;z-index:2;font-size:17px;line-height:25px}
+.t-b{position:absolute;right:45px;top:375px;z-index:2;font-size:28px;font-weight:700;line-height:33px;white-space:nowrap}
+
+/* ---------- Review ---------- */
+.review{height:775px}
+.rv-img{left:160px;top:271px;object-fit:cover}
+.rv-body{left:801px;top:291px;width:959px}
+.rv-body h3{display:flex;align-items:baseline;gap:20px;font-size:28px;font-weight:700;line-height:33px}
+.rv-body h3 span{font-size:24px;font-weight:500;color:var(--gray)}
+.rv-text{margin-top:50px;font-size:18px;line-height:31px;color:#333;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rv-meta{margin-top:10px;display:flex;align-items:center;gap:8px;font-size:15px;line-height:22px;color:#888}
+.stars{color:var(--navy);font-size:15px;letter-spacing:1px}
+.tags{margin-top:83px;display:flex;gap:8px}
+.tags li{height:37px;padding:0 21px;display:flex;align-items:center;border:1px solid var(--navy);border-radius:999px;color:var(--navy);font-size:16px;font-weight:500;white-space:nowrap}
+.rv-bar{left:160px;top:659px;width:1600px;height:1px;background:#ddd}
+.rv-bar i{display:block;width:400px;height:1px;background:#000}
+
+/* ---------- Shop ---------- */
+.shop{height:736px;color:#fff}
+.shop::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35);z-index:1}
+.shop-head,.p-list{z-index:2}
+.shop-head{left:160px;top:217px;width:295px}
+.kick{font-size:24px;font-weight:500;line-height:29px}
+.shop-head h2{margin-top:16px;font-size:40px;font-weight:700;line-height:48px;white-space:nowrap}
+.sdesc{margin-top:16px;width:240px;font-size:18px;line-height:28px}
+.shop-btn{margin-top:96px;display:inline-flex;align-items:center;gap:4px;height:41px;padding:0 17px;border:1px solid #fff;border-radius:4px;font-size:16px;font-weight:500}
+.p-list{left:593px;top:217px;display:flex;gap:32px}
+.p-list li{width:268px}
+.p-list img{width:268px;height:242px;object-fit:cover;border-radius:4px}
+.p-list p{margin-top:16px;font-size:16px;line-height:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p-list b{display:block;margin-top:6px;font-size:16px;line-height:19px;font-weight:700}
+
+/* ---------- Events ---------- */
+.events{height:824px}
+.ev-head{left:0;width:1920px;top:100px;text-align:center}
+.e-list{left:190px;top:272px;display:flex;gap:20px}
+.e-list li{width:500px;height:333px}
+.e-list a{position:relative;display:block;width:100%;height:100%;overflow:hidden;border-radius:4px;color:#fff}
+.e-list a::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.05) 50%,rgba(0,0,0,.4));z-index:1}
+.e-txt{position:absolute;left:40px;top:50px;z-index:2;display:flex;flex-direction:column;gap:10px}
+.e-txt b{font-size:24px;font-weight:700;line-height:29px;white-space:nowrap}
+.e-txt span{font-size:16px;line-height:19px}
+.e-list small{position:absolute;left:40px;top:266px;z-index:2;font-size:14px;line-height:17px}
+.e-all{left:914px;top:685px;width:92px;height:39px;font-size:16px;font-weight:500}
+
+/* ---------- Card banner ---------- */
+.cardbn{height:453px}
+.cb-box{left:45px;top:48px;width:1830px;height:357px;background:#000912;color:#fff;overflow:hidden;border-radius:4px}
+.cb-img{left:1040px;top:0}
+.cb-txt{left:160px;top:77px;display:flex;flex-direction:column}
+.cb-s{font-size:26px;line-height:31px}
+.cb-txt b{margin-top:12px;font-size:48px;font-weight:700;line-height:57px;white-space:nowrap}
+.cb-go{margin-top:72px;display:flex;align-items:center;gap:8px;font-size:26px;line-height:31px}
+
+/* ---------- Footer ---------- */
+.ft{height:548px;background:var(--navy);color:#fff}
+.ft-logo{left:155px;top:80px}
+.ft-cs{right:160px;top:80px;white-space:nowrap}
+.ft-cs .t{font-size:20px;line-height:24px}
+.ft-cs .tel{margin-top:8px;font-size:30px;font-weight:700;line-height:36px}
+.ft-cs .h{margin-top:10px;font-size:15px;line-height:22px;opacity:.85}
+.ft-l1{left:155px;top:302px;display:flex;gap:28px;font-size:18px;font-weight:600;line-height:21px}
+.ft-l2{left:155px;top:342px;display:flex;gap:28px;font-size:14px;line-height:17px;opacity:.85}
+.ft-l1 a:hover,.ft-l2 a:hover{text-decoration:underline}
+.ft-sns{left:155px;top:378px}
+.family{left:1541px;top:365px;width:219px;height:35px;padding:0 0 0 14px;display:flex;justify-content:space-between;align-items:center;border:1px solid rgba(255,255,255,.7);font-size:15px}
+.copy{left:155px;top:447px;font-size:14px;line-height:17px;opacity:.7}
+.badges{left:1464px;top:443px}
